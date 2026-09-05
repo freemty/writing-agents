@@ -1,4 +1,10 @@
-# Writing Agents
+# Claude Code adapter examples
+
+These are Claude-specific schema and setup examples, not portable role-body
+requirements. Check the installed host's supported fields before applying them.
+Keep the current model/reasoning setting unless the task requests a change;
+persistent memory and background execution are optional host features. Creating
+or installing an agent requires the corresponding task, not a model-count goal.
 
 ## Overview
 
